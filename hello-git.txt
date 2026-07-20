@@ -1,0 +1,11 @@
+Hello, Git! 👋
+
+This file was created on a feature branch called "my-branch".
+
+The GitHub workflow I am practicing:
+  1. Create a branch off main
+  2. Add a file and commit it
+  3. Push the branch to GitHub
+  4. Open a Pull Request, review it, and merge into main
+
+If you can read this on the "main" branch, the merge worked. ✅
